@@ -1,0 +1,22 @@
+{
+  "name": "AETHER \u2014 Spatial Productivity Workspace",
+  "short_name": "AETHER",
+  "description": "Liquid Glass all-in-one Tasks, Notes, Habit Lab, and Deep Work Focus Engine.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06080f",
+  "theme_color": "#06080f",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='48' fill='%2306080f'/%3E%3Ccircle cx='96' cy='96' r='54' fill='%2338bdf8'/%3E%3Ccircle cx='96' cy='96' r='22' fill='%2306080f'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='128' fill='%2306080f'/%3E%3Ccircle cx='256' cy='256' r='144' fill='%2338bdf8'/%3E%3Ccircle cx='256' cy='256' r='58' fill='%2306080f'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
